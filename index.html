@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zeynep'e Hiç Solmayan Çiçek</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="sky"></div>
+  <div class="particles"></div>
+  <div class="meteors"></div>
+  <div class="hearts"></div>
+
+  <header>
+    <div class="logo">♡ Bu çiçek senin için 💗</div>
+
+    <nav>
+      <a class="active" href="#">Ana Sayfa</a>
+      <a href="#">Üzülme</a>
+      <a href="#">Seni Seviyorum Çünkü</a>
+    </nav>
+
+    <button class="music" onclick="toggleMusic()">♪</button>
+  </header>
+
+  <main>
+    <h1 class="star-name" id="starName">Zeynep♡</h1>
+
+    <p class="title-text">Sana bir hediyem var demiştim...</p>
+    <p class="title-text pink">Hiç solmayan bir çiçek.</p>
+
+    <div class="rose" onclick="openFlower()">
+      <div class="petal p1"></div>
+      <div class="petal p2"></div>
+      <div class="petal p3"></div>
+      <div class="petal p4"></div>
+      <div class="petal p5"></div>
+      <div class="petal p6"></div>
+      <div class="petal p7"></div>
+      <div class="core"></div>
+      <div class="stem"></div>
+      <div class="leaf l1"></div>
+      <div class="leaf l2"></div>
+    </div>
+
+    <button class="open-btn" onclick="openFlower()">ÇİÇEĞİ AÇ</button>
+
+    <p id="message" class="message">
+      Bu çiçek hiç solmayacak...<br>
+      Çünkü senin için açtı Zeynep ♡
+    </p>
+  </main>
+
+  <footer>
+    <div>✦ Bizim Güzel Hikayemiz♡♡♡</div>
+    <div>♡ Seni Seviyorum Çünkü♡♡♡</div>
+    <div>✉ Üzülmeeeeee♡♡♡</div>
+    <div>⏱ Geri Sayım<br><span>♡Bir Nefes Kadar Yakın♡</span></div>
+  </footer>
+
+  <audio id="bgMusic" loop>
+    <source src="kisen.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
